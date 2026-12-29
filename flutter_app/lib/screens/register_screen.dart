@@ -72,6 +72,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                   style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold, color: AppTheme.primary)),
               const Text("Start your journey with us", style: TextStyle(color: Colors.white54)),
               const SizedBox(height: 24),
+
               _field("Username", "Enter your username", Icons.person, userCtrl),
               const SizedBox(height: 12),
               _field("Email", "Enter your email", Icons.email, emailCtrl),
@@ -82,6 +83,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
               const SizedBox(height: 12),
               _field("Confirm Password", "Confirm your password", Icons.lock, confirmCtrl, obscure: true),
               const SizedBox(height: 16),
+
               Row(
                 children: [
                   Checkbox(
@@ -95,12 +97,15 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 ],
               ),
               const SizedBox(height: 16),
+
               SizedBox(
                 width: double.infinity,
                 height: 50,
                 child: ElevatedButton(
                   onPressed: busy ? null : _register,
-                  child: busy ? const CircularProgressIndicator(color: Colors.black) : const Text("Register"),
+                  child: busy
+                      ? const CircularProgressIndicator(color: Colors.black)
+                      : const Text("Register"),
                 ),
               ),
               const SizedBox(height: 14),

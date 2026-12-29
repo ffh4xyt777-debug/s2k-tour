@@ -52,7 +52,9 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     if (loading) {
-      return Scaffold(body: Center(child: CircularProgressIndicator(color: AppTheme.primary)));
+      return Scaffold(
+        body: Center(child: CircularProgressIndicator(color: AppTheme.primary)),
+      );
     }
 
     return Scaffold(
@@ -79,9 +81,12 @@ class _HomeScreenState extends State<HomeScreen> {
                     Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        const Text("WELCOME BACK,", style: TextStyle(fontSize: 10, color: Colors.white54)),
-                        Text(user?['username'] ?? '', style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
-                        Text("CM ID: ${user?['cm_id'] ?? ''}", style: TextStyle(fontSize: 11, color: AppTheme.primary)),
+                        const Text("WELCOME BACK,",
+                            style: TextStyle(fontSize: 10, color: Colors.white54)),
+                        Text(user?['username'] ?? '',
+                            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+                        Text("CM ID: ${user?['cm_id'] ?? ''}",
+                            style: TextStyle(fontSize: 11, color: AppTheme.primary)),
                       ],
                     ),
                   ],
@@ -97,8 +102,10 @@ class _HomeScreenState extends State<HomeScreen> {
                             top: 0,
                             child: Container(
                               padding: const EdgeInsets.all(3),
-                              decoration: const BoxDecoration(color: Colors.red, shape: BoxShape.circle),
-                              child: Text("$unread", style: const TextStyle(fontSize: 9, fontWeight: FontWeight.bold)),
+                              decoration: const BoxDecoration(
+                                  color: Colors.red, shape: BoxShape.circle),
+                              child: Text("$unread",
+                                  style: const TextStyle(fontSize: 9, fontWeight: FontWeight.bold)),
                             ),
                           ),
                       ],
@@ -115,7 +122,8 @@ class _HomeScreenState extends State<HomeScreen> {
                         children: [
                           Icon(Icons.account_balance_wallet, size: 16, color: AppTheme.primary),
                           const SizedBox(width: 6),
-                          Text("৳ ${user?['balance'] ?? '0'}", style: const TextStyle(fontWeight: FontWeight.bold)),
+                          Text("৳ ${user?['balance'] ?? '0'}",
+                              style: const TextStyle(fontWeight: FontWeight.bold)),
                         ],
                       ),
                     ),
@@ -124,13 +132,18 @@ class _HomeScreenState extends State<HomeScreen> {
               ],
             ),
             const SizedBox(height: 20),
+
             Container(
               height: 150,
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(16),
                 border: Border.all(color: AppTheme.primary.withOpacity(0.5)),
-                gradient: const LinearGradient(colors: [Color(0xFF1F1F1F), Color(0xFF3A2208)]),
-                image: bannerUrl.isNotEmpty ? DecorationImage(image: NetworkImage(bannerUrl), fit: BoxFit.cover) : null,
+                gradient: const LinearGradient(
+                  colors: [Color(0xFF1F1F1F), Color(0xFF3A2208)],
+                ),
+                image: bannerUrl.isNotEmpty
+                    ? DecorationImage(image: NetworkImage(bannerUrl), fit: BoxFit.cover)
+                    : null,
               ),
               padding: const EdgeInsets.all(20),
               child: bannerUrl.isEmpty
@@ -142,7 +155,11 @@ class _HomeScreenState extends State<HomeScreen> {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text("Join Our", style: TextStyle(fontSize: 16)),
-                              Text("Telegram community", style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: AppTheme.primary)),
+                              Text("Telegram community",
+                                  style: TextStyle(
+                                      fontSize: 20,
+                                      fontWeight: FontWeight.bold,
+                                      color: AppTheme.primary)),
                             ],
                           ),
                         ),
@@ -152,11 +169,13 @@ class _HomeScreenState extends State<HomeScreen> {
                   : null,
             ),
             const SizedBox(height: 20),
+
             Row(
               children: [
                 Container(width: 4, height: 18, color: AppTheme.primary),
                 const SizedBox(width: 8),
-                const Text("BR MATCH", style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
+                const Text("BR MATCH",
+                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
               ],
             ),
             const SizedBox(height: 12),
@@ -168,11 +187,13 @@ class _HomeScreenState extends State<HomeScreen> {
               ],
             ),
             const SizedBox(height: 20),
+
             Row(
               children: [
                 Container(width: 4, height: 18, color: AppTheme.primary),
                 const SizedBox(width: 8),
-                const Text("SQUAD MATCHES", style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
+                const Text("SQUAD MATCHES",
+                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
               ],
             ),
             const SizedBox(height: 12),

@@ -23,8 +23,13 @@ class WelcomeNotice extends StatelessWidget {
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
                 color: AppTheme.bg,
-                boxShadow: [BoxShadow(color: AppTheme.primary.withOpacity(0.4), blurRadius: 25)],
-                image: const DecorationImage(image: AssetImage(AppTheme.logoAsset), fit: BoxFit.cover),
+                boxShadow: [
+                  BoxShadow(color: AppTheme.primary.withOpacity(0.4), blurRadius: 25),
+                ],
+                image: const DecorationImage(
+                  image: AssetImage(AppTheme.logoAsset),
+                  fit: BoxFit.cover,
+                ),
               ),
             ),
             const SizedBox(height: 14),
