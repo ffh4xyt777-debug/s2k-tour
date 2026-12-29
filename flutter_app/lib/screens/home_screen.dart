@@ -149,7 +149,7 @@ class _HomeScreenState extends State<HomeScreen> {
               child: bannerUrl.isEmpty
                   ? Row(
                       children: [
-                        const Expanded(
+                        Expanded(
                           child: Column(
                             mainAxisAlignment: MainAxisAlignment.center,
                             crossAxisAlignment: CrossAxisAlignment.start,
